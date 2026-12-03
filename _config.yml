@@ -5,7 +5,7 @@ github_username: HIGHGUINet
 url: "https://highguinet.github.io"
 baseurl: ""
 # Paste the content value from Search Console's HTML verification tag here.
-google_site_verification: ""
+google_site_verification: "sEV6iDfyfYBj979DfkbLlKPTV4WGhDGUXixJV-0Nmqc"
 
 markdown: kramdown
 kramdown:
