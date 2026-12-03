@@ -32,6 +32,7 @@
   venue: "IEEE Access, vol. 11, Mar. 2023"
   journal: access
   pdf: "paper/2023/Dual_Gradient_Based_Snow_Attentive_Desnowing.pdf"
+  image: "figures/dual-gradient-desnowing-overview.png"
 
 - type: journal
   year: 2022
