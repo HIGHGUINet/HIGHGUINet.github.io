@@ -1,0 +1,18 @@
+---
+layout: null
+permalink: /sitemap.xml
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  {%- assign sitemap_pages = site.pages | sort: 'url' -%}
+  {%- for sitemap_page in sitemap_pages -%}
+    {%- assign url_extension = sitemap_page.url | split: '.' | last -%}
+    {%- if sitemap_page.sitemap != false and sitemap_page.url != '/404.html' -%}
+      {%- if sitemap_page.url == '/' or url_extension == 'html' %}
+  <url>
+    <loc>{{ sitemap_page.url | replace: 'index.html', '' | absolute_url | xml_escape }}</loc>
+  </url>
+      {%- endif -%}
+    {%- endif -%}
+  {%- endfor %}
+</urlset>
