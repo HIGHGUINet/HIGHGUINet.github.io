@@ -1,0 +1,70 @@
+# Current journal metrics, checked against official publisher sources on 2026-12-04.
+# IF years are JIF reference years, not the year of the publication on this site.
+# Quartile badges are shown only for verified JCR Q1 journals.
+
+mir:
+  name: "Machine Intelligence Research"
+  impact_factor: "10.0"
+  impact_factor_year: 2025
+  impact_factor_source: "https://link.springer.com/journal/11633"
+  quartile: "Q1"
+  quartile_year: 2025
+  quartile_category: "Automation & Control Systems; Computer Science, Artificial Intelligence"
+  quartile_source: "https://link.springer.com/journal/11633/updates/27291038"
+  quartile_note: "Q1 follows from the publisher-reported JCR ranks of 5/88 and 24/210, both within the top 25%."
+
+grsl:
+  name: "IEEE Geoscience and Remote Sensing Letters"
+  impact_factor: "4.8"
+  impact_factor_year: 2025
+  impact_factor_source: "https://www.grss-ieee.org/publications/geoscience-and-remote-sensing-letters/"
+  impact_factor_year_source: "https://open.ieee.org/wp-content/uploads/IEEE-Title-List-September-2026-CAPES.pdf"
+  # The official IEEE title list reports JCR Q2; no Q1 badge is displayed.
+
+access:
+  name: "IEEE Access"
+  impact_factor: "4.2"
+  impact_factor_year: 2025
+  impact_factor_source: "https://ieeeaccess.ieee.org/about/bibliometrics/"
+  # The official IEEE title list reports JCR Q2; no Q1 badge is displayed.
+
+tip:
+  name: "IEEE Transactions on Image Processing"
+  impact_factor: "15.3"
+  impact_factor_year: 2025
+  impact_factor_source: "https://open.ieee.org/wp-content/uploads/IEEE-Title-List-September-2026-CAPES.pdf"
+  quartile: "Q1"
+  quartile_year: 2025
+  quartile_category: "Publisher-reported JIF quartile; category not specified in the title list"
+  quartile_source: "https://open.ieee.org/wp-content/uploads/IEEE-Title-List-September-2026-CAPES.pdf"
+
+mtap:
+  name: "Multimedia Tools and Applications"
+  publisher_source: "https://link.springer.com/journal/11042"
+  note: "The current publisher page does not display a Journal Impact Factor or JCR quartile."
+  # The previously displayed IF 3.0 could not be verified on the current official page.
+
+tits:
+  name: "IEEE Transactions on Intelligent Transportation Systems"
+  impact_factor: "9.1"
+  impact_factor_year: 2025
+  impact_factor_source: "https://ieee-itss.org/pub/t-its/"
+  quartile: "Q1"
+  quartile_year: 2025
+  quartile_category: "Publisher-reported JIF quartile; category not specified in the title list"
+  quartile_source: "https://open.ieee.org/wp-content/uploads/IEEE-Title-List-September-2026-CAPES.pdf"
+
+iet_cv:
+  name: "IET Computer Vision"
+  impact_factor: "1.4"
+  impact_factor_year: 2025
+  impact_factor_source: "https://ietresearch.onlinelibrary.wiley.com/journal/17519640/journal-metrics"
+  # No JCR quartile is stated on the official publisher metrics page.
+
+sensors:
+  name: "Sensors"
+  impact_factor: "4.0"
+  impact_factor_year: 2025
+  impact_factor_source: "https://www.mdpi.com/journal/sensors"
+  impact_factor_year_source: "https://www.mdpi.com/journal/Sensors/news-and-conferences/news/17120"
+  # The publisher reports JCR Q2 and CiteScore Q1. Only JCR Q1 earns a badge.

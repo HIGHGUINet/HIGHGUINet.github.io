@@ -33,7 +33,7 @@ title: Publications
 
 <h2 id="journal">Journal Publications</h2>
 
-<p class="pub-meta">Impact Factors shown are the journal's current (2024 JCR) values, not the value at time of publication.</p>
+<p class="journal-metrics-note">Journal metrics are from official publisher sources, checked on December 4, 2026. IF refers to the 2025 Journal Impact Factor, not the value at the time of publication. Only verified JCR Q1 status is shown; quartiles depend on the subject category. IF values of 10 or higher are highlighted.</p>
 
 {% assign journal = site.data.publications | where: 'type', 'journal' %}
 {% assign years = journal | map: 'year' | uniq | sort | reverse %}
@@ -47,7 +47,8 @@ title: Publications
     <div class="pub-body">
       <div class="pub-title">{{ pub.title }}</div>
       <div class="pub-meta">{{ pub.authors }}</div>
-      <div class="pub-meta">{{ pub.venue }}{% if pub.if %} · IF {{ pub.if }}{% endif %}</div>
+      <div class="pub-meta">{{ pub.venue }}</div>
+      {% include journal-metrics.html journal=pub.journal %}
       {% if pub.pdf %}<div class="pub-links"><a href="{{ pub.pdf | uri_escape | relative_url }}">PDF</a></div>{% endif %}
     </div>
   </div>

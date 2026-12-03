@@ -135,6 +135,53 @@ h2 { font-size: 1.3rem; margin-top: 2.2em; border-bottom: 1px solid var(--border
 .pub-card .pub-meta { color: var(--muted); font-size: 0.9rem; margin-top: 4px; }
 .pub-card .pub-links { margin-top: 6px; font-size: 0.9rem; }
 
+.journal-metrics-note {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+.journal-metrics {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 10px;
+  margin-top: 10px;
+}
+.metric-badge {
+  display: inline-block;
+  padding: 2px 9px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  color: var(--fg);
+  font-size: 0.875rem;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+.metric-badge-high-if {
+  color: #704400;
+  background: #fff0c2;
+  border-color: #d6a836;
+  font-weight: 700;
+}
+.metric-badge-q1 {
+  color: #116044;
+  background: #e3f4ec;
+  border-color: #94cbb0;
+  font-weight: 600;
+}
+.metric-details { color: var(--muted); font-size: 0.875rem; }
+.metric-details summary { cursor: pointer; }
+.metric-details[open] { flex-basis: 100%; }
+.metric-source-content { overflow-wrap: anywhere; }
+.metric-source-content p { margin: 6px 0; }
+.metric-details summary:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+@media (prefers-color-scheme: dark) {
+  .metric-badge-high-if { color: #ffe09a; background: #44351a; border-color: #8d702c; }
+  .metric-badge-q1 { color: #a4e5c7; background: #173b2d; border-color: #3d8162; }
+}
+
 .site-footer {
   border-top: 1px solid var(--border);
   color: var(--muted);

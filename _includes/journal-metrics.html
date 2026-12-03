@@ -1,0 +1,26 @@
+{% assign journal_metrics = site.data.journals[include.journal] %}
+{% if journal_metrics %}
+<div class="journal-metrics">
+  {% if journal_metrics.impact_factor %}
+    {% assign impact_factor_number = journal_metrics.impact_factor | plus: 0.0 %}
+  <span class="metric-badge{% if impact_factor_number >= 10 %} metric-badge-high-if{% endif %}" title="{{ journal_metrics.impact_factor_year }} Journal Impact Factor">IF {{ journal_metrics.impact_factor }}</span>
+  {% endif %}
+  {% if journal_metrics.quartile == 'Q1' %}
+  <span class="metric-badge metric-badge-q1" title="{{ journal_metrics.quartile_year }} JCR Q1: {{ journal_metrics.quartile_category | escape }}">JCR Q1</span>
+  {% endif %}
+  <details class="metric-details">
+    <summary>Metrics &amp; sources</summary>
+    <div class="metric-source-content">
+      {% if journal_metrics.impact_factor %}
+      <p>{{ journal_metrics.impact_factor_year }} Journal Impact Factor: {{ journal_metrics.impact_factor }}. <a href="{{ journal_metrics.impact_factor_source | escape }}" target="_blank" rel="noopener">Official source</a>{% if journal_metrics.impact_factor_year_source %} · <a href="{{ journal_metrics.impact_factor_year_source | escape }}" target="_blank" rel="noopener">Reference year</a>{% endif %}</p>
+      {% endif %}
+      {% if journal_metrics.quartile == 'Q1' %}
+      <p>{{ journal_metrics.quartile_year }} JCR Q1. {{ journal_metrics.quartile_category | escape }}. <a href="{{ journal_metrics.quartile_source | escape }}" target="_blank" rel="noopener">Quartile source</a></p>
+        {% if journal_metrics.quartile_note %}<p>{{ journal_metrics.quartile_note | escape }}</p>{% endif %}
+      {% endif %}
+      {% if journal_metrics.note %}<p>{{ journal_metrics.note | escape }}</p>{% endif %}
+      {% if journal_metrics.publisher_source %}<p><a href="{{ journal_metrics.publisher_source | escape }}" target="_blank" rel="noopener">Official journal page</a></p>{% endif %}
+    </div>
+  </details>
+</div>
+{% endif %}

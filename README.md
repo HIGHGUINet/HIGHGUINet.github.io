@@ -7,11 +7,16 @@ automatically builds and deploys to `https://highguinet.github.io`.
 
 1. Put the PDF (or image) file in `paper/<year>/`.
 2. Add an entry to the relevant file: `_data/publications.yml` (`type: journal` or
-   `conference`; journal entries can include an `if:` field for the journal's current
-   Impact Factor), `_data/awards.yml` (awards), `_data/patents.yml` (patents), or
+   `conference`; journal entries use a `journal:` key such as `tip` to reference
+   `_data/journals.yml` for shared metrics), `_data/awards.yml` (awards), `_data/patents.yml` (patents), or
    `_data/news.yml` (news).
 3. `git add -A`, `git commit`, `git push` - GitHub Actions builds and deploys
    automatically (takes 1-2 minutes).
+
+Journal metrics are maintained in `_data/journals.yml`. Record the JIF reference year
+and official source URL when updating an Impact Factor. Set `quartile: Q1` only when
+the JCR rank is verified, with its year, category or publisher ranking basis, and source.
+Other quartiles are not displayed. IF values of 10 or higher are highlighted automatically.
 
 ## One-time setup
 
@@ -38,9 +43,8 @@ bundle exec jekyll serve
   is officially published, add the `pdf` field in `_data/publications.yml` and remove it from
   `.gitignore` (title/authors are already filled in)
 - Once the ACCV 2026 paper (`418_Interference_Gated_Continu.pdf`, "Interference-Gated Continual
-  Learning for Deepfake Detection") is officially published: fill in the real author list in
-  `_data/publications.yml` (currently TODO - the source PDF is an anonymous submission copy),
-  add the `pdf` field, and remove it from `.gitignore`
+  Learning for Deepfake Detection") is officially published: add the `pdf` field in
+  `_data/publications.yml` and remove it from `.gitignore` (the author list has been supplied)
 - Swap the profile photo (`figures/me.png`) for a different one if desired
 - Fill in patent numbers in `_data/patents.yml` (US/EP/JP, and the missing KOR ones)
 
