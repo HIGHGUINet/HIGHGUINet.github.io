@@ -41,8 +41,7 @@ tip:
 mtap:
   name: "Multimedia Tools and Applications"
   publisher_source: "https://link.springer.com/journal/11042"
-  note: "The current publisher page does not display a Journal Impact Factor or JCR quartile."
-  # The previously displayed IF 3.0 could not be verified on the current official page.
+  note: "MTAP papers use the latest JIF already released on their online publication date. Historical values and sources are recorded per paper in publications.yml."
 
 tits:
   name: "IEEE Transactions on Intelligent Transportation Systems"

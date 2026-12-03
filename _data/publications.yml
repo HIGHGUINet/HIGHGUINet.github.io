@@ -49,6 +49,15 @@
   authors: "Suhyeon Ha, Guisik Kim, Junseok Kwon"
   venue: "Multimedia Tools and Applications (MTAP), vol. 81, May 2022"
   journal: mtap
+  published_online: "2022-05-02"
+  published_online_source: "https://link.springer.com/article/10.1007/s11042-022-13123-4"
+  metrics_at_publication:
+    impact_factor: "2.757"
+    impact_factor_year: 2020
+    impact_factor_source: "https://www.ums.edu.my/fkj/images/Research/JIFQuartile.pdf#page=195"
+    jcr_released: "2021-06-30"
+    jcr_release_source: "https://clarivate.com/academia-government/blog/the-2021-journal-citation-reports-a-continuing-evolution-in-journal-intelligence/"
+    # The next JCR release was June 28, 2022, after this paper's online publication.
   image: "figures/style-palette.jpg"
   # Subscription journal - PDF not published
 
@@ -76,6 +85,15 @@
   authors: "Guisik Kim, Dong Wook Shu, Junseok Kwon"
   venue: "Multimedia Tools and Applications (MTAP), vol. 80, pp. 29129-29138, 2021"
   journal: mtap
+  published_online: "2021-06-17"
+  published_online_source: "https://link.springer.com/article/10.1007/s11042-021-11127-0"
+  metrics_at_publication:
+    impact_factor: "2.313"
+    impact_factor_year: 2019
+    impact_factor_source: "https://biblio.ugent.be/publication/8618298"
+    jcr_released: "2020-06-29"
+    jcr_release_source: "https://clarivate.com/academia-government/blog/the-2020-journal-citation-reports-helping-you-make-better-informed-decisions-with-confidence/"
+    # Published online before the June 30, 2021 release of the 2020 JIF.
   image: "figures/reid-triplet.jpg"
   # Subscription journal - PDF not published
 

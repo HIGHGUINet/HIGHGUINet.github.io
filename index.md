@@ -43,7 +43,7 @@ Early-stage inquiries are also welcome. We can explore potential applications an
   <div class="pub-body">
     <div class="pub-title">{{ pub.title }}</div>
     <div class="pub-meta">{{ pub.authors }} · {{ pub.venue }}</div>
-    {% if pub.journal %}{% include journal-metrics.html journal=pub.journal %}{% endif %}
+    {% if pub.journal %}{% include journal-metrics.html journal=pub.journal publication=pub %}{% endif %}
     {% if pub.pdf %}<div class="pub-links"><a href="{{ pub.pdf | uri_escape | relative_url }}">PDF</a></div>{% endif %}
   </div>
 </div>

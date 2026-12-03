@@ -1,9 +1,13 @@
 {% assign journal_metrics = site.data.journals[include.journal] %}
+{% assign historical_metrics = include.publication.metrics_at_publication %}
+{% if historical_metrics %}
+  {% assign journal_metrics = historical_metrics %}
+{% endif %}
 {% if journal_metrics.impact_factor or journal_metrics.quartile == 'Q1' %}
 <div class="journal-metrics">
   {% if journal_metrics.impact_factor %}
     {% assign impact_factor_number = journal_metrics.impact_factor | plus: 0.0 %}
-  <span class="metric-badge{% if impact_factor_number >= 10 %} metric-badge-high-if{% endif %}" title="{{ journal_metrics.impact_factor_year }} Journal Impact Factor">IF {{ journal_metrics.impact_factor }}</span>
+  <span class="metric-badge{% if impact_factor_number >= 10 %} metric-badge-high-if{% endif %}" title="{{ journal_metrics.impact_factor_year }} Journal Impact Factor{% if historical_metrics %}; latest available on {{ include.publication.published_online }}{% endif %}">IF {{ journal_metrics.impact_factor }}{% if historical_metrics %} ({{ journal_metrics.impact_factor_year }} JIF, at publication){% endif %}</span>
   {% endif %}
   {% if journal_metrics.quartile == 'Q1' %}
   <span class="metric-badge metric-badge-q1" title="{{ journal_metrics.quartile_year }} JCR Q1: {{ journal_metrics.quartile_category | escape }}">JCR Q1</span>
