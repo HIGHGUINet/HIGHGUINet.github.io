@@ -53,6 +53,15 @@ Early-stage inquiries are also welcome. We can explore potential applications an
 
 ## Reviewer Activity
 
-**Journals**: IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI), IEEE Transactions on Image Processing (TIP), IEEE Transactions on Information Forensics and Security (TIFS), IEEE Signal Processing Letters, Artificial Intelligence Review, Neurocomputing, Journal of Visual Communication and Image Representation (JVCIR), IEEE Geoscience and Remote Sensing Letters (GRSL)
+**Journals**
+
+- IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI)
+- IEEE Transactions on Image Processing (TIP)
+- IEEE Transactions on Information Forensics and Security (TIFS)
+- IEEE Signal Processing Letters
+- Artificial Intelligence Review
+- Neurocomputing
+- Journal of Visual Communication and Image Representation (JVCIR)
+- IEEE Geoscience and Remote Sensing Letters (GRSL)
 
 **Conferences**: CVPR, ICCV, ECCV, BMVC, AAAI, ACCV, and NTIRE / AIM / AIMS workshops
